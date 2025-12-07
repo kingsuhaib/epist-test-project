@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "thoughtId": 1,
+    "type": "believe"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "thoughtId": 2,
+    "type": "unsure"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "thoughtId": 3,
+    "type": "unsure"
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "thoughtId": 4,
+    "type": "disbelief"
+  },
+  {
+    "id": 5,
+    "userId": 1,
+    "thoughtId": 2,
+    "type": "unsure"
+  },
+  {
+    "id": 6,
+    "userId": 1,
+    "thoughtId": 1,
+    "type": "unsure"
+  },
+  {
+    "id": 7,
+    "userId": 1,
+    "thoughtId": 3,
+    "type": "unsure"
+  },
+  {
+    "id": 8,
+    "userId": 1,
+    "thoughtId": 4,
+    "type": "unsure"
+  },
+  {
+    "id": 9,
+    "userId": 1,
+    "thoughtId": 5,
+    "type": "disbelief"
+  },
+  {
+    "id": 10,
+    "userId": 5,
+    "thoughtId": 1,
+    "type": "unsure"
+  },
+  {
+    "id": 12,
+    "userId": 5,
+    "thoughtId": 3,
+    "type": "believe"
+  },
+  {
+    "id": 13,
+    "userId": 5,
+    "thoughtId": 4,
+    "type": "disbelief"
+  },
+  {
+    "id": 14,
+    "userId": 5,
+    "thoughtId": 2,
+    "type": "unsure"
+  },
+  {
+    "id": 15,
+    "userId": 9,
+    "thoughtId": 1,
+    "type": "disbelief"
+  },
+  {
+    "id": 16,
+    "userId": 9,
+    "thoughtId": 2,
+    "type": "believe"
+  },
+  {
+    "id": 17,
+    "userId": 9,
+    "thoughtId": 3,
+    "type": "disbelief"
+  },
+  {
+    "id": 18,
+    "userId": 9,
+    "thoughtId": 4,
+    "type": "disbelief"
+  }
+]

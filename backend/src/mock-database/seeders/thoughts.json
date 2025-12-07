@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "createdUser": 1,
+    "text": "Artificial intelligence will fundamentally transform human society within the next decade."
+  },
+  {
+    "id": 2,
+    "createdUser": 2,
+    "text": "Democracy requires active participation from informed citizens to function effectively."
+  },
+  {
+    "id": 3,
+    "createdUser": 3,
+    "text": "Climate change is the most pressing challenge facing humanity today."
+  },
+  {
+    "id": 4,
+    "createdUser": 1,
+    "text": "Education systems should prioritize critical thinking over memorization."
+  },
+  {
+    "id": 5,
+    "createdUser": 4,
+    "text": "Universal basic income could provide economic security in an automated future."
+  },
+  {
+    "id": 6,
+    "createdUser": 5,
+    "text": "Scientific method is the most reliable path to understanding objective truth."
+  },
+  {
+    "id": 7,
+    "createdUser": 2,
+    "text": "Individual privacy is a fundamental human right that must be protected."
+  },
+  {
+    "id": 8,
+    "createdUser": 6,
+    "text": "Free markets drive innovation more effectively than centralized planning."
+  },
+  {
+    "id": 9,
+    "createdUser": 7,
+    "text": "Art and creativity are essential to human flourishing and cannot be reduced to utility."
+  },
+  {
+    "id": 10,
+    "createdUser": 3,
+    "text": "Renewable energy technology will make fossil fuels obsolete within twenty years."
+  },
+  {
+    "id": 11,
+    "createdUser": 8,
+    "text": "Mental health deserves equal attention and resources as physical health."
+  },
+  {
+    "id": 12,
+    "createdUser": 4,
+    "text": "Global cooperation is necessary to solve problems that transcend national borders."
+  },
+  {
+    "id": 13,
+    "createdUser": 9,
+    "text": "Technology companies should be held accountable for content on their platforms."
+  },
+  {
+    "id": 14,
+    "createdUser": 5,
+    "text": "Work-life balance is essential for long-term productivity and wellbeing."
+  },
+  {
+    "id": 15,
+    "createdUser": 10,
+    "text": "Diversity of perspectives leads to better decision-making in organizations."
+  },
+  {
+    "id": 16,
+    "createdUser": 6,
+    "text": "Space exploration represents humanity's best hope for long-term survival."
+  },
+  {
+    "id": 17,
+    "createdUser": 7,
+    "text": "Local communities are better positioned to solve their problems than distant governments."
+  },
+  {
+    "id": 18,
+    "createdUser": 8,
+    "text": "Empathy and compassion can be cultivated through deliberate practice."
+  },
+  {
+    "id": 19,
+    "createdUser": 9,
+    "text": "Open source collaboration demonstrates the power of collective intelligence."
+  },
+  {
+    "id": 20,
+    "createdUser": 10,
+    "text": "Financial literacy should be a required component of basic education."
+  },
+  {
+    "id": 21,
+    "createdUser": 1,
+    "text": "Remote work will become the default for knowledge workers worldwide."
+  },
+  {
+    "id": 22,
+    "createdUser": 2,
+    "text": "Misinformation poses a serious threat to democratic institutions."
+  },
+  {
+    "id": 23,
+    "createdUser": 3,
+    "text": "Sustainable agriculture is key to feeding the growing global population."
+  },
+  {
+    "id": 24,
+    "createdUser": 4,
+    "text": "Healthcare is a human right that should be accessible to all people."
+  },
+  {
+    "id": 25,
+    "createdUser": 5,
+    "text": "Continuous learning is essential for professional relevance in the modern economy."
+  }
+]
+
